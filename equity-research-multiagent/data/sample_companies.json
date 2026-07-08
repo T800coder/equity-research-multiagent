@@ -1,0 +1,92 @@
+{
+  "INFY": {
+    "company_name": "Infosys Limited",
+    "sector": "IT Services",
+    "currency": "INR",
+    "current_price": 1512.30,
+    "shares_outstanding_cr": 414.5,
+    "financials": {
+      "revenue_cr": 158381,
+      "ebitda_cr": 38200,
+      "ebit_cr": 33900,
+      "net_income_cr": 26750,
+      "free_cash_flow_cr": 25100,
+      "total_debt_cr": 3400,
+      "cash_and_equivalents_cr": 12100,
+      "total_equity_cr": 84400,
+      "interest_expense_cr": 210
+    },
+    "growth_assumptions": {
+      "revenue_growth_next_5y": 0.10,
+      "terminal_growth": 0.04,
+      "wacc": 0.115,
+      "fcf_margin": 0.158
+    },
+    "business_summary": "Infosys is a global leader in next-generation digital services and consulting, enabling clients in more than 50 countries to navigate their digital transformation. Core segments include IT services, BPM, and consulting, with growing exposure to AI-led delivery and cloud modernization.",
+    "recent_headlines": [
+      "Infosys reports steady deal wins in BFSI vertical amid cautious IT spending environment",
+      "Infosys expands AI-led delivery capabilities via new Topaz platform enhancements",
+      "Rupee depreciation provides modest tailwind to IT services margins this quarter"
+    ]
+  },
+  "TCS": {
+    "company_name": "Tata Consultancy Services",
+    "sector": "IT Services",
+    "currency": "INR",
+    "current_price": 3845.00,
+    "shares_outstanding_cr": 365.0,
+    "financials": {
+      "revenue_cr": 240893,
+      "ebitda_cr": 62500,
+      "ebit_cr": 56100,
+      "net_income_cr": 45900,
+      "free_cash_flow_cr": 41200,
+      "total_debt_cr": 1200,
+      "cash_and_equivalents_cr": 9800,
+      "total_equity_cr": 128700,
+      "interest_expense_cr": 90
+    },
+    "growth_assumptions": {
+      "revenue_growth_next_5y": 0.09,
+      "terminal_growth": 0.04,
+      "wacc": 0.11,
+      "fcf_margin": 0.171
+    },
+    "business_summary": "TCS is India's largest IT services company by revenue, providing consulting-led, cognitive-powered IT services, business solutions, and outsourcing across banking, retail, and manufacturing verticals globally.",
+    "recent_headlines": [
+      "TCS signs multi-year mega deal with European retail conglomerate",
+      "TCS BaNCS platform sees increased adoption among mid-size global banks",
+      "Attrition rate stabilizes as TCS reports healthy headcount addition"
+    ]
+  },
+  "HDFCBANK": {
+    "company_name": "HDFC Bank Limited",
+    "sector": "Banking & Financial Services",
+    "currency": "INR",
+    "current_price": 1642.00,
+    "shares_outstanding_cr": 760.0,
+    "financials": {
+      "revenue_cr": 210500,
+      "ebitda_cr": 98000,
+      "ebit_cr": 92000,
+      "net_income_cr": 64500,
+      "free_cash_flow_cr": 38000,
+      "total_debt_cr": 812000,
+      "cash_and_equivalents_cr": 145000,
+      "total_equity_cr": 358000,
+      "interest_expense_cr": 41000
+    },
+    "growth_assumptions": {
+      "revenue_growth_next_5y": 0.14,
+      "terminal_growth": 0.05,
+      "wacc": 0.13,
+      "fcf_margin": 0.18
+    },
+    "business_summary": "HDFC Bank is India's largest private-sector bank by assets, offering retail and wholesale banking, treasury operations, and a growing digital banking franchise following its merger with HDFC Ltd.",
+    "recent_headlines": [
+      "HDFC Bank reports improved CASA ratio post-merger integration",
+      "RBI commentary on unsecured lending growth draws sector-wide scrutiny",
+      "HDFC Bank expands rural branch network to deepen deposit franchise"
+    ]
+  }
+}

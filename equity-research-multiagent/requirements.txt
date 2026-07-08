@@ -1,0 +1,16 @@
+# Core orchestration
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# LLM providers (pick one or both — see README for setup)
+langchain-groq>=0.2.0        # free tier: https://console.groq.com
+langchain-ollama>=0.2.0      # optional: fully local, no API key
+
+# Tools
+ddgs>=9.0.0                  # DuckDuckGo search, no API key needed
+
+# Testing
+pytest>=8.0.0
+
+# Env management
+python-dotenv>=1.0.0
